@@ -113,208 +113,208 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "AppAuth",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/AppAuth.xcframework.zip",
-            checksum: "7a28984fe61110b510d795b7c8541f4f457772dc182462dbf436da252a6c99c6"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/AppAuth.xcframework.zip",
+            checksum: "e0cb1b88142a0ec71badaab3a8c8926530123f5d249a98df391d7c96fb6ffaf7"
         ),
         .binaryTarget(
             name: "AppCheckCore",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/AppCheckCore.xcframework.zip",
-            checksum: "25f310f5f0c87d0c8c6fe16e2bb68a723005fd617ccbc8c230eb54fc32ec779c"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/AppCheckCore.xcframework.zip",
+            checksum: "6df49f145aaf8db5ac5d8349d2263850138a58810153d0cf282fcdc021cf9ccf"
         ),
         .binaryTarget(
             name: "AppsFlyerLib",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/AppsFlyerLib.xcframework.zip",
-            checksum: "208b3a8c0f1887d1e3b8279f035b33bd90106bf78f37962daffd52658a7dc018"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/AppsFlyerLib.xcframework.zip",
+            checksum: "d611c869bdea09794b254408653fa9512be99ccf377f96648048d4517935f593"
         ),
         .binaryTarget(
             name: "FBAEMKit",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FBAEMKit.xcframework.zip",
-            checksum: "3fb52057a06965215cdf24d074413ae9f1a5abd6b7b02af59c0b9db80dd7c10d"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FBAEMKit.xcframework.zip",
+            checksum: "c210c2af770a9d8c36eda3b35bb96cb684753b71fbdf851fdd12a6a1085844e3"
         ),
         .binaryTarget(
             name: "FBLPromises",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FBLPromises.xcframework.zip",
-            checksum: "f4371b83ade2241adc67003b8771c2fc0673230476103f9d37b081069fc28ae7"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FBLPromises.xcframework.zip",
+            checksum: "1d60444dc294d510c26eb8de86e7c8db5a843b41cc24aff61bd8d8d55c43bd0d"
         ),
         .binaryTarget(
             name: "FBSDKCoreKit_Basics",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FBSDKCoreKit_Basics.xcframework.zip",
-            checksum: "6cdaa118e8a58e20cfb94964838a808e91fa69cbf8007c36c94153902ae69b5f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FBSDKCoreKit_Basics.xcframework.zip",
+            checksum: "2aee1a9dcfa9208be37717a0c8677a04b06fd3029ec57c2d3334685f7f5a41c1"
         ),
         .binaryTarget(
             name: "FBSDKCoreKit",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FBSDKCoreKit.xcframework.zip",
-            checksum: "0c04fb99a9cccf752ac64af0b109641706bb5e5eaa4388c53cb309beb39633d5"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FBSDKCoreKit.xcframework.zip",
+            checksum: "d79e291a9b5aabb0f683a2c350f76ef4f167be28ddbfb3be816eb9f0363fbaf6"
         ),
         .binaryTarget(
             name: "FBSDKLoginKit",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FBSDKLoginKit.xcframework.zip",
-            checksum: "b89b6aa8243aba9850a4948d8111c34df56ee725a3c1ef6175ed997bd2b528c2"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FBSDKLoginKit.xcframework.zip",
+            checksum: "e98ffd424049482410c355761798ebef1b679e588a1f68c04cabb4338f199aad"
         ),
         .binaryTarget(
             name: "FBSDKShareKit",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FBSDKShareKit.xcframework.zip",
-            checksum: "4e289054610a48b149e46960ff50d6c98053691d0fa1d5c3706a17b46e0bfe40"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FBSDKShareKit.xcframework.zip",
+            checksum: "09793a090140a7bec56af0e0edbfc9bf782417292bcf702235efede6be0c2ca7"
         ),
         .binaryTarget(
             name: "FirebaseAnalytics",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FirebaseAnalytics.xcframework.zip",
-            checksum: "7d9101345fa578545ff457884f4450157d3a92ad95a230f75712ee3da4432aad"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FirebaseAnalytics.xcframework.zip",
+            checksum: "c0576bc385e325249aa4785086463e3327f49b5c2813490ebc22049ff6eef6b7"
         ),
         .binaryTarget(
             name: "FirebaseCore",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FirebaseCore.xcframework.zip",
-            checksum: "3aee70e928816e63a2896af7080a4ee44cdd08878dfae9b7359d9276d61929fc"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FirebaseCore.xcframework.zip",
+            checksum: "246e888ccd63711f01987500c1e52b43c2a9315427e7ac662ff61b51135faa2d"
         ),
         .binaryTarget(
             name: "FirebaseCoreInternal",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FirebaseCoreInternal.xcframework.zip",
-            checksum: "cceb69657690fa6a690bf4666699e7c236fdf14f9e0132f7904f00980412b73a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FirebaseCoreInternal.xcframework.zip",
+            checksum: "1d408a8f34f6e8af9f5ed98b4cf839f76a270b56e1b2416ff172bfb1ef144fe3"
         ),
         .binaryTarget(
             name: "FirebaseInstallations",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FirebaseInstallations.xcframework.zip",
-            checksum: "4324f61f14fa22478f2bdfc8688cedfaa14294fd828338f6d2756efa1ffd2b8c"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FirebaseInstallations.xcframework.zip",
+            checksum: "a1eecb2709499b27014d3c4ea900ad2fa6cc7d2b37e8ad18d40d75d2470aaf08"
         ),
         .binaryTarget(
             name: "FirebaseMessaging",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FirebaseMessaging.xcframework.zip",
-            checksum: "1a801bce9186e13806ba001b033e38f0b52673553bbd71cb0d94caf0d031c688"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FirebaseMessaging.xcframework.zip",
+            checksum: "c94606142dac2059fd5269a664c1a5d0b5244fc6d395bc7bb8be6046a68698af"
         ),
         .binaryTarget(
             name: "FMDB",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/FMDB.xcframework.zip",
-            checksum: "cf3b8e7a288075adbbeaa89414eb64cf99381a030927a28f8aa4416882472bbf"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/FMDB.xcframework.zip",
+            checksum: "4daf9754153aebf9bedbe476ab82a45bd96a33522e21ae9d18f7a3abcbf0ec82"
         ),
         .binaryTarget(
             name: "GoogleAdsOnDeviceConversion",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GoogleAdsOnDeviceConversion.xcframework.zip",
-            checksum: "770ee472ae9bca4928917166bc60de6b078378f02c2e1b57b8a85702e806ef95"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GoogleAdsOnDeviceConversion.xcframework.zip",
+            checksum: "f360851d55d2d2348217c7967d867dcfd70a042c05540a871c92f59d97815fbe"
         ),
         .binaryTarget(
             name: "GoogleAppMeasurement",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GoogleAppMeasurement.xcframework.zip",
-            checksum: "d29e9502c604f5e174637439efebe2879315c4e575ab382fee8467e08b8f0a9c"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GoogleAppMeasurement.xcframework.zip",
+            checksum: "63998b6f01a0a182f6d16cb94208d7ec38f48a254ca33f21d66951338a633875"
         ),
         .binaryTarget(
             name: "GoogleAppMeasurementIdentitySupport",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GoogleAppMeasurementIdentitySupport.xcframework.zip",
-            checksum: "363b574fad39dfe673b173fa76154e57777adf4827bfa83253d3156ffe32218f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GoogleAppMeasurementIdentitySupport.xcframework.zip",
+            checksum: "4c70bb0c2f9f71c8f778add8ef1dc71de413ff9af6443d24d337fc6395e8b719"
         ),
         .binaryTarget(
             name: "GoogleDataTransport",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GoogleDataTransport.xcframework.zip",
-            checksum: "eb18637ffc2ded395098fd56ec5099b41fe8b1778ac739cfc13ae74040804df2"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GoogleDataTransport.xcframework.zip",
+            checksum: "48d8cd5e15fc8a6a75ee33f123794f00c30656751ddaeeeba6af39526dead870"
         ),
         .binaryTarget(
             name: "GoogleSignIn",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GoogleSignIn.xcframework.zip",
-            checksum: "072b7aa56341f28e90ea493b86d91d706d2607ff31e47501183b48291a54c50a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GoogleSignIn.xcframework.zip",
+            checksum: "ca7d84c54c671c0c5aac1e8d89bfff25386fdcacd58095da581bdb090e1a3be5"
         ),
         .binaryTarget(
             name: "GoogleUtilities",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GoogleUtilities.xcframework.zip",
-            checksum: "e195e8d572e8fd2768f1a92c1e4830f17f0e7b51a936f7364cea3e4202d4d920"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GoogleUtilities.xcframework.zip",
+            checksum: "1bee08c01478e8aa3e56c7383f12cf426fc6f112bb25772852f7847ee6bff1fb"
         ),
         .binaryTarget(
             name: "GTMAppAuth",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GTMAppAuth.xcframework.zip",
-            checksum: "a2de32717afbee7719d4c4ae8008ea28da55dde5d22f4d3ad5c3298c8f57263a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GTMAppAuth.xcframework.zip",
+            checksum: "45f9e2ded33eb5082922eff627aa19ba7d79581fe99aa3c97932b63c81b7913d"
         ),
         .binaryTarget(
             name: "GTMSessionFetcher",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/GTMSessionFetcher.xcframework.zip",
-            checksum: "43a02a5d93c82f3e5bf13799dd054f636396c66ff461c19f69f8b09661f60475"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/GTMSessionFetcher.xcframework.zip",
+            checksum: "3035ec94cb2439580abf344aa7be4e9e314dfabadd189372bb54c52128ddac05"
         ),
         .binaryTarget(
             name: "KakaoCommon",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/KakaoCommon.xcframework.zip",
-            checksum: "e192b0fb93299fbb7c6e98f29628bc9ce4b4af87a7eca653fc9c0f1e8a200a07"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/KakaoCommon.xcframework.zip",
+            checksum: "3f2989532810a574744ed5775baf552e0b7dc0328b8f1d06dfbed975869d8e2f"
         ),
         .binaryTarget(
             name: "KakaoLink",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/KakaoLink.xcframework.zip",
-            checksum: "85890573c2a2f51435ff5137e73dab7c3a106de9fe473600da410b70843fb81c"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/KakaoLink.xcframework.zip",
+            checksum: "6431d3c9e2f9e591fcb6c6c5c535efc13396c1176530bdda4da88d9f7aff1c9e"
         ),
         .binaryTarget(
             name: "KakaoMessageTemplate",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/KakaoMessageTemplate.xcframework.zip",
-            checksum: "905da54c1a71c18eedfc26d70c9c1d79726baff772ff0360e3e6c527bfb988c4"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/KakaoMessageTemplate.xcframework.zip",
+            checksum: "06adb6f3cba0c58a08f482e85be0945b7fb974702fa7291e832a2768ee72ced1"
         ),
         .binaryTarget(
             name: "KakaoOpenSDK",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/KakaoOpenSDK.xcframework.zip",
-            checksum: "02a9c0866e9f352cc007afdb44c9b82f4648b0b6c127748faa40f7fdd31e1e62"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/KakaoOpenSDK.xcframework.zip",
+            checksum: "fa35cf04952dc61cc7eaa6fe4e050520dc426cd6d8e842a7b8e4c755b465525a"
         ),
         .binaryTarget(
             name: "Masonry",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/Masonry.xcframework.zip",
-            checksum: "47f1f896204f1e4b4c03529e0486a88c98d8b3ec464b630536c4ef7af738a9ea"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/Masonry.xcframework.zip",
+            checksum: "e1a7d5f847341653d63f464902d5c69a2c82269e0a24077bfe4a020f5ce33592"
         ),
         .binaryTarget(
             name: "nanopb",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/nanopb.xcframework.zip",
-            checksum: "aa8798446a734aeb39e472e422671f121b9faa32be68df8ddd7bb19cd2f412c4"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/nanopb.xcframework.zip",
+            checksum: "b397dce0f6bd69508fb7b26cbea41686e06275d27fa4d7847e788b13634c717e"
         ),
         .binaryTarget(
             name: "NaverThirdPartyLogin",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/NaverThirdPartyLogin.xcframework.zip",
-            checksum: "e9628aefa83949c8f9af75eca7700534815c4658c08b65586f9e575577158980"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/NaverThirdPartyLogin.xcframework.zip",
+            checksum: "8f44c5934e6da7c464716431716584a2f2aebf7098c783ecce032c9c516cb550"
         ),
         .binaryTarget(
             name: "onesdk_ios_ubee",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/onesdk_ios_ubee.xcframework.zip",
-            checksum: "d52066f1a68454a66a146a5770735ebcebfe8844fb190594cbb2c7a15b36b186"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/onesdk_ios_ubee.xcframework.zip",
+            checksum: "0462f6e8c3e9412d98b3d10c852d0e6676082381ae446c96e3417b05bfabf8b1"
         ),
         .binaryTarget(
             name: "onesdk_ios_ubkakao",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/onesdk_ios_ubkakao.xcframework.zip",
-            checksum: "ee779e63c09dfb995bb158d3861ab575067256cbb5ccb9ed85aaf00fa6d4744e"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/onesdk_ios_ubkakao.xcframework.zip",
+            checksum: "721d826c411ecba7c5c31079811620356cc7067e94a38153e87aa3d67e1f7fc7"
         ),
         .binaryTarget(
             name: "onesdk_ios_ubwechat",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/onesdk_ios_ubwechat.xcframework.zip",
-            checksum: "8d8162e0bf7a05f051b839cd23c5b59354c168089a240fcf3afdb9327c1515ed"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/onesdk_ios_ubwechat.xcframework.zip",
+            checksum: "e96714f1ab2c6f19bddc1fdbe3c4b346a9c01d7d8423a409ced298140fcf4aaa"
         ),
         .binaryTarget(
             name: "OnesdkBaitianFramework",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/OnesdkBaitianFramework.xcframework.zip",
-            checksum: "c5073598bc684e1311907525acd1ce9e1fcbda42f8ce26c60f64d8149a6879c4"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/OnesdkBaitianFramework.xcframework.zip",
+            checksum: "c7a299982b55c56c4a37f7e7d206836a623f209ff55b1f8a7c1ea01bb242f516"
         ),
         .binaryTarget(
             name: "OnesdkFireBaseCloudMessage",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/OnesdkFireBaseCloudMessage.xcframework.zip",
-            checksum: "cdd8bc4bb1eb8765d71ef35f81bb39947bcbe651a35103590cdaa4c58ed1018a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/OnesdkFireBaseCloudMessage.xcframework.zip",
+            checksum: "82350a8e2abaf1a86fc664e5dd810ddf79658248ec962580178c9f7f007690cf"
         ),
         .binaryTarget(
             name: "OneSDKIAPHelperFramework",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/OneSDKIAPHelperFramework.xcframework.zip",
-            checksum: "d8617204bb1f7e130d6c47e2b095aeb60856ed384ceba10e0ce0c7358ca7d626"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/OneSDKIAPHelperFramework.xcframework.zip",
+            checksum: "86e71642a3780b6383adac9898728973e58fe7e39fe0c6602f447acaa90c6bb5"
         ),
         .binaryTarget(
             name: "OnesdkSeacommon",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/OnesdkSeacommon.xcframework.zip",
-            checksum: "45ad9b5e3a2f5affccb3d9b5948f2ed36183e94193dea6459b6e3d6af6759475"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/OnesdkSeacommon.xcframework.zip",
+            checksum: "87acd1f57f7e797e4710d03ec3cedda7f29f31871b41644f5cc53f847a5084a8"
         ),
         .binaryTarget(
             name: "OtherPartySDKFramework",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/OtherPartySDKFramework.xcframework.zip",
-            checksum: "5d0884d7ae2c11e0c13402a7b5de840a2b84593e200eaa3314ff6c97f0972e48"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/OtherPartySDKFramework.xcframework.zip",
+            checksum: "52a63287aa98e0652bb28f0d69fd3ffa31d21bd437e47929c15240b29fa0fc1c"
         ),
         .binaryTarget(
             name: "Promises",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/Promises.xcframework.zip",
-            checksum: "c9657ef8c61cd665047733c8ee6c63db38ce0c3abf811c9fdf7aacf2993cdd53"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/Promises.xcframework.zip",
+            checksum: "c299a6fbf517bc53ecc188a8ae5673a930a420d5e5223679e52961c78a241875"
         ),
         .binaryTarget(
             name: "RecaptchaInterop",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/RecaptchaInterop.xcframework.zip",
-            checksum: "40602c0dced0d2a4c664373a7f91f79d1747b24d3067f5805d6bdb740c5a9a09"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/RecaptchaInterop.xcframework.zip",
+            checksum: "393c31345f87112cd8da46c1854cbbbf9809b6805cb391d97274059f83df3f1b"
         ),
         .binaryTarget(
             name: "UnityUbeejoyManager",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1587030/UnityUbeejoyManager.xcframework.zip",
-            checksum: "f77c91519d6e5f976e96860d498feb88d327aa9c26ab57b4691eebe4b8232090"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/MadfunSDK/3.0.8-dev-1588453/UnityUbeejoyManager.xcframework.zip",
+            checksum: "d1ac6375de40784bbb2bd6a90cf1c72c80886f33548848e7d97079743e2b25d2"
         )
     ]
 )
